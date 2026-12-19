@@ -88,3 +88,6 @@ instance/
 
 # poetry
 poetry.lock
+
+# Maister
+.maister/
